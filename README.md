@@ -76,3 +76,9 @@ By combining these activities, Kazakh Improve Quickly provides a more diverse an
 
 Developed as an independent project.
 
+## 📄 Project Presentation
+
+You can view the project presentation here:
+
+[View Qazaq Improve Quickly Presentation (PDF)](presentation/QIQ.pdf)
+
